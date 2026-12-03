@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: app
-          image: ghcr.io/owner/lab7:replace-me
+          image: ghcr.io/menak49/glo-4008_lab_7@sha256:00dc544c43b95b1cb5a88c83266e38f1e2435de8f28427c3788da6a4436fe76c
           ports:
             - containerPort: 8080
           securityContext:

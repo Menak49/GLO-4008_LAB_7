@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/OWNER/REPO.git
+    repoURL: https://github.com/menak49/GLO-4008_LAB_7.git
     targetRevision: main
     path: kubernetes
   destination:
